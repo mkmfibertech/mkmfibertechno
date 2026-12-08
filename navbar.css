@@ -60,6 +60,15 @@
   color: var(--aqua); /* الهوفر أكوا */
     background: rgba(56, 189, 248, 0.1); /* لمسة أكوا خفيفة جداً */
 }
+.new-nav a.site-link {
+    color: var(--navy);
+    background: var(--gold);
+    font-weight: 700;
+}
+.new-nav a.site-link:hover {
+    color: var(--navy);
+    background: var(--aqua);
+}
 .social-icons a { 
     color: var(--aqua); /* الأيقونات أكوا */
 }
