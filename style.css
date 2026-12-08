@@ -560,7 +560,7 @@ td strong, .price-text {
    F. LUXURY CLASSIC TOUCHES (تكات وحركات الفخامة الكلاسيكية للموقع)
 ============================================================================ */
 html { scroll-behavior: smooth !important; }
-::-webkit-scrollbar { width: 100px !important; background-color: #f1f5f9 !important; }
+::-webkit-scrollbar { width: 12px !important; background-color: #f1f5f9 !important; }
 ::-webkit-scrollbar-thumb {
     background: linear-gradient(to bottom, #0f172a, #0055aa) !important; 
     border-radius: 10px !important;
