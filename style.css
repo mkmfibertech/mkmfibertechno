@@ -1332,3 +1332,251 @@ div[class*="section"],
     color:#22c55e;
     font-size:20px;
 }
+
+
+/* =========================================================
+   FiberTechno visual polish layer
+   Preserves the existing navy / gold / aqua identity.
+   ========================================================= */
+:root {
+    --ft-navy-deep: #071126;
+    --ft-navy-soft: rgba(11, 19, 43, 0.78);
+    --ft-gold-soft: rgba(197, 160, 89, 0.22);
+    --ft-aqua-soft: rgba(56, 189, 248, 0.16);
+    --ft-shadow: 0 18px 45px rgba(0, 0, 0, 0.20);
+    --ft-radius-lg: 22px;
+    --ft-radius-md: 16px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background:
+        radial-gradient(circle at 8% 0%, rgba(56, 189, 248, 0.08), transparent 28rem),
+        radial-gradient(circle at 92% 18%, rgba(197, 160, 89, 0.08), transparent 30rem),
+        var(--navy, #0b132b);
+}
+
+main { isolation: isolate; }
+
+.page-header-unified,
+.home-section-wrapper,
+.content-section,
+.cta-section,
+.price-section,
+.features-section,
+.services-laser-grid,
+.why-us-section,
+.ftth-solutions-section,
+.working-hours-section,
+.faq-section,
+.media-reviews-section,
+.products-body {
+    width: min(1180px, calc(100% - 32px));
+    margin-inline: auto;
+}
+
+.page-header-unified {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--ft-gold-soft);
+    border-radius: var(--ft-radius-lg);
+    box-shadow: var(--ft-shadow);
+}
+
+.page-header-unified::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    inset-inline-end: -70px;
+    inset-block-start: -80px;
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.home-section-wrapper,
+.content-section,
+.price-section,
+.features-section,
+.why-us-section,
+.ftth-solutions-section,
+.working-hours-section,
+.faq-section,
+.media-reviews-section {
+    padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+.section-title,
+.section-title h2,
+.cta-title,
+.page-header-unified h1 { text-wrap: balance; }
+
+.section-title::after,
+.page-header-unified h1::after {
+    content: "";
+    display: block;
+    width: 54px;
+    height: 3px;
+    margin: 0.8rem auto 0;
+    border-radius: 99px;
+    background: linear-gradient(90deg, var(--aqua), var(--gold));
+}
+
+.card-special,
+.feature-card,
+.service-item,
+.step-card,
+.review-card,
+.info-card,
+.why-us-card,
+.ftth-card,
+.hours-card,
+.gallery-card,
+.video-responsive-card,
+.products-card,
+.featured-product-card,
+.laser-card,
+.media-box,
+.home-info-card {
+    border: 1px solid rgba(197, 160, 89, 0.32);
+    border-radius: var(--ft-radius-md);
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025));
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+    transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease, background 220ms ease;
+}
+
+.card-special:hover,
+.feature-card:hover,
+.service-item:hover,
+.step-card:hover,
+.review-card:hover,
+.info-card:hover,
+.why-us-card:hover,
+.ftth-card:hover,
+.hours-card:hover,
+.gallery-card:hover,
+.video-responsive-card:hover,
+.products-card:hover,
+.featured-product-card:hover,
+.laser-card:hover,
+.media-box:hover,
+.home-info-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(56, 189, 248, 0.62);
+    background: linear-gradient(145deg, rgba(56, 189, 248, 0.10), rgba(255, 255, 255, 0.04));
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.24), 0 0 0 1px rgba(56, 189, 248, 0.08);
+}
+
+button,
+.btn,
+a.products-button,
+a.category-header-btn,
+a.service-order,
+.products-send-btn {
+    transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+button:hover,
+.btn:hover,
+a.products-button:hover,
+a.category-header-btn:hover,
+a.service-order:hover,
+.products-send-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(56, 189, 248, 0.5);
+    outline-offset: 3px;
+}
+
+img { max-width: 100%; height: auto; }
+
+.gallery-card img,
+.video-responsive-card img,
+.products-card img,
+.featured-product-card img,
+.media-box img { transition: transform 300ms ease, filter 300ms ease; }
+
+.gallery-card:hover img,
+.video-responsive-card:hover img,
+.products-card:hover img,
+.featured-product-card:hover img,
+.media-box:hover img {
+    transform: scale(1.035);
+    filter: saturate(1.08);
+}
+
+.price-table,
+table {
+    overflow: hidden;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid rgba(197, 160, 89, 0.32);
+    border-radius: var(--ft-radius-md);
+}
+
+.price-table th,
+table th { background: rgba(197, 160, 89, 0.14); color: var(--gold); }
+
+input,
+select,
+textarea {
+    border-color: rgba(197, 160, 89, 0.42) !important;
+    border-radius: 10px !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Added by layout.js only when JavaScript is available, so content stays visible on failure. */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 650ms ease, transform 650ms ease;
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-on-scroll.is-visible { opacity: 1; transform: none; }
+
+@media (max-width: 640px) {
+    .page-header-unified,
+    .home-section-wrapper,
+    .content-section,
+    .cta-section,
+    .price-section,
+    .features-section,
+    .services-laser-grid,
+    .why-us-section,
+    .ftth-solutions-section,
+    .working-hours-section,
+    .faq-section,
+    .media-reviews-section,
+    .products-body { width: min(100% - 20px, 1180px); }
+
+    .home-section-wrapper,
+    .content-section,
+    .price-section,
+    .features-section,
+    .why-us-section,
+    .ftth-solutions-section,
+    .working-hours-section,
+    .faq-section,
+    .media-reviews-section { padding-block: 2.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+    .reveal-on-scroll { opacity: 1; transform: none; }
+}
